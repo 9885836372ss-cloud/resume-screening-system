@@ -1,0 +1,11 @@
+Candidate,Resume,Match Score,Missing Skills
+Sarah,Python Machine Learning Pandas NumPy Scikit-learn SQL Git Statistics,56.76,
+John,Python Machine Learning SQL Pandas Git Data Analysis,54.13,"numpy, scikit-learn"
+Olivia,Python Machine Learning NLP TensorFlow SQL Git,49.44,"pandas, numpy, scikit-learn"
+Robert,Python Flask SQL Git Machine Learning,48.07,"pandas, numpy, scikit-learn"
+Emma,Python NLP Deep Learning TensorFlow Pandas,45.17,"machine learning, sql, numpy, scikit-learn, git"
+Daniel,Python Data Analysis Statistics SQL Pandas,39.01,"machine learning, numpy, scikit-learn, git"
+Michael,Excel Tableau Power BI Data Analysis,28.15,"python, machine learning, sql, pandas, numpy, scikit-learn, git"
+Alice,Python SQL Excel Data Analysis Tableau,22.93,"machine learning, pandas, numpy, scikit-learn, git"
+David,Java Spring Boot MySQL HTML CSS,0.0,"python, machine learning, pandas, numpy, scikit-learn, git"
+Sophia,JavaScript React NodeJS MongoDB,0.0,"python, machine learning, sql, pandas, numpy, scikit-learn, git"
